@@ -99,7 +99,7 @@
 }
 
 .pallet-type-content p a {
-  color: var(--orange);
+  color: var(--orange-text);
   text-decoration: underline;
   text-underline-offset: 3px;
 }

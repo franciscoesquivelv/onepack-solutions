@@ -92,7 +92,7 @@
 .insumo-tagline {
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--orange);
+  color: var(--orange-text);
   margin: 0;
   font-style: italic;
 }

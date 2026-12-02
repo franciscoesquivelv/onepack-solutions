@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
     } else {
       window.addEventListener('load', hideLoader, { once: true });
       // Red de seguridad: si algun recurso externo cuelga, no dejar el loader puesto
-      setTimeout(hideLoader, 3000);
+      setTimeout(hideLoader, 1200);
     }
   }
 
@@ -127,13 +127,20 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.textContent = 'Enviando...';
       if (msgEl) { msgEl.hidden = true; msgEl.classList.remove('form-message--success', 'form-message--error'); }
 
-      sendToZohoCRM(form);
+      // Honeypot: si un bot llenó el campo oculto, no enviamos nada
+      if (form.querySelector('[name="botcheck"]')?.checked || form.querySelector('[name="botcheck"]')?.value) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Enviar mensaje';
+        return;
+      }
 
       try {
         const res  = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: formData });
         const data = await res.json();
 
         if (data.success) {
+          // Zoho solo recibe el contacto cuando el correo ya salió, para no duplicar al reintentar
+          sendToZohoCRM(form);
           trackEvent('generate_lead', { form_id: 'contacto', service: formData.get('service') || 'sin_seleccion', volume: formData.get('volume') || 'sin_seleccion', destination: formData.get('destination') || 'sin_seleccion', page_path: location.pathname });
           if (msgEl) {
             msgEl.classList.add('form-message--success');
