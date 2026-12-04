@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es-SV">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valoración de proyecto | Onepack Solutions</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" href="/assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;background:#f5f5f7;color:#0a0f1e;line-height:1.5}
+header{background:#0a0f1e;padding:20px 16px;text-align:center} header img{height:34px}
+main{max-width:720px;margin:0 auto;padding:28px 16px 48px}
+.card{background:#fff;border:1px solid #e8e8ec;border-radius:16px;padding:28px 24px}
+h1{font-size:1.6rem;color:#001e61} h2{font-size:1.05rem;color:#001e61;margin-bottom:4px}
+.intro{color:#55555d;margin-top:8px;font-size:.95rem}
+section{border-top:1px solid #e8e8ec;margin-top:24px;padding-top:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));column-gap:14px}
+.fld{display:block;border:0;margin-top:14px;min-width:0}
+.fld>span,legend{display:block;font-size:.85rem;font-weight:500;margin-bottom:6px;color:#33333b}
+input:not([type=checkbox]):not([type=radio]),select,textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid #c4c4cc;border-radius:10px;background:#fff;color:inherit}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid #ff671d;outline-offset:2px}
+.opts{display:flex;flex-wrap:wrap;gap:10px 18px} .opts label{display:flex;align-items:center;gap:8px;font-size:.95rem;padding:4px 0}
+.opts input{width:18px;height:18px;accent-color:#c85117}
+.invalid input:not([type=checkbox]):not([type=radio]),.invalid select{border-color:#b3261e} .invalid>span,.invalid legend{color:#b3261e}
+button{margin-top:24px;width:100%;font:inherit;font-weight:600;background:#c85117;color:#fff;border:0;border-radius:10px;padding:14px;cursor:pointer}
+button:hover{background:#b04512} button:disabled{opacity:.6;cursor:default}
+#status{margin-top:12px;font-size:.92rem;color:#b3261e}
+.note{margin-top:12px;font-size:.8rem;color:#6b6b73}
+#done h1{margin-bottom:8px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><img src="/assets/logos/logo-white.svg" alt="Onepack Solutions"></header>
+<main>
+<form class="card" id="form" novalidate>
+<h1>Valoración de proyecto</h1>
+<p class="intro">Tarima plástica de 48 × 40 pulgadas (1.22 × 1.02 m). Completar el formulario toma aproximadamente 3 minutos. Los campos marcados con * son obligatorios.</p>
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
+<section><h2>Información de contacto</h2><div class="grid"><label class="fld"><span>Nombre completo *</span><input name="Nombre completo" type="text" required autocomplete="name"></label><label class="fld"><span>Empresa *</span><input name="Empresa" type="text" required autocomplete="organization"></label><label class="fld"><span>Cargo</span><input name="Cargo" type="text" autocomplete="organization-title"></label><label class="fld"><span>Correo electrónico *</span><input name="email" type="email" required autocomplete="email"></label><label class="fld"><span>Teléfono o WhatsApp *</span><input name="Teléfono o WhatsApp" type="tel" required autocomplete="tel"></label></div></section><section><h2>Entrega</h2><div class="grid"><label class="fld"><span>País *</span><input name="País" type="text" required autocomplete="country-name"></label><label class="fld"><span>Ciudad *</span><input name="Ciudad" type="text" required autocomplete="address-level2"></label></div><label class="fld"><span>Dirección de entrega *</span><input name="Dirección de entrega" type="text" required autocomplete="street-address"></label><label class="fld"><span>Direcciones de entrega adicionales</span><textarea name="Direcciones adicionales" rows="2"></textarea></label></section><section><h2>Requerimiento</h2><fieldset class="fld" data-req data-name="Compatibilidad con 48 x 40"><legend>¿La medida de 48 × 40 pulgadas es compatible con su operación? *</legend><div class="opts"><label><input type="radio" name="Compatibilidad con 48 x 40" value="Sí"> Sí</label><label><input type="radio" name="Compatibilidad con 48 x 40" value="Requiere validación"> Requiere validación</label><label><input type="radio" name="Compatibilidad con 48 x 40" value="No"> No</label></div></fieldset><div id="dimBox" hidden><label class="fld"><span>Indique las dimensiones de su carga (largo × ancho × alto, con unidad de medida) *</span><input name="Dimensiones de la carga" type="text" required ></label></div><div class="grid"><label class="fld"><span>Cantidad estimada de tarimas *</span><input name="Cantidad estimada de tarimas" type="text" required inputmode="numeric"></label><label class="fld"><span>Periodicidad *</span><select name="Periodicidad" required><option value="">Seleccione</option><option>Pedido único</option><option>Mensual</option><option>Anual</option><option>Por temporada</option></select></label></div><label class="fld"><span>Tarima que utiliza actualmente</span><select name="Tarima actual"><option value="">Sin especificar</option><option>Madera</option><option>Plástico</option><option>Otra</option><option>Ninguna</option></select></label></section><section><h2>Carga y operación</h2><label class="fld"><span>Producto a transportar o almacenar *</span><input name="Producto" type="text" required ></label><div class="grid"><label class="fld"><span>Peso máximo por tarima (kg) *</span><input name="Peso máximo por tarima (kg)" type="text" required inputmode="decimal"></label><label class="fld"><span>Peso promedio por tarima (kg)</span><input name="Peso promedio por tarima (kg)" type="text" inputmode="decimal"></label></div><fieldset class="fld" data-req data-name="Uso con carga"><legend>Uso de la tarima con carga *</legend><div class="opts"><label><input type="checkbox" name="Uso con carga" value="Almacenamiento en rack"> Almacenamiento en rack</label><label><input type="checkbox" name="Uso con carga" value="Estiba en piso"> Estiba en piso</label><label><input type="checkbox" name="Uso con carga" value="Transporte"> Transporte</label></div></fieldset><div id="rackBox" hidden><label class="fld"><span>Tipo de rack *</span><select name="Tipo de rack" required><option value="">Seleccione</option><option>Selectivo</option><option>Drive-in</option><option>Dinámico</option><option>Otro o no lo sé</option></select></label></div><label class="fld"><span>Niveles de estiba</span><input name="Niveles de estiba" type="text" ></label><label class="fld"><span>Recorrido de la tarima *</span><select name="Recorrido de la tarima" required><option value="">Seleccione</option><option>Permanece en sus instalaciones</option><option>Se envía a clientes y retorna</option><option>Se envía a clientes sin retorno</option><option>Exportación</option></select></label><fieldset class="fld" data-name="Equipo de manejo"><legend>Equipo de manejo</legend><div class="opts"><label><input type="checkbox" name="Equipo de manejo" value="Montacargas"> Montacargas</label><label><input type="checkbox" name="Equipo de manejo" value="Transpaleta"> Transpaleta</label><label><input type="checkbox" name="Equipo de manejo" value="Línea automatizada"> Línea automatizada</label></div></fieldset><fieldset class="fld" data-name="Condiciones de operación"><legend>Condiciones de operación</legend><div class="opts"><label><input type="checkbox" name="Condiciones de operación" value="Refrigeración o congelación"> Refrigeración o congelación</label><label><input type="checkbox" name="Condiciones de operación" value="Humedad o lavado"> Humedad o lavado</label><label><input type="checkbox" name="Condiciones de operación" value="Industria alimentaria"> Industria alimentaria</label><label><input type="checkbox" name="Condiciones de operación" value="Intemperie"> Intemperie</label></div></fieldset></section><section><h2>Proyecto</h2><fieldset class="fld" data-req data-name="Modalidad de interés"><legend>Modalidad de interés *</legend><div class="opts"><label><input type="radio" name="Modalidad de interés" value="Compra"> Compra</label><label><input type="radio" name="Modalidad de interés" value="Renta (pallet pooling)"> Renta (pallet pooling)</label><label><input type="radio" name="Modalidad de interés" value="Por definir"> Por definir</label></div></fieldset><label class="fld"><span>Fecha estimada de inicio</span><input name="Fecha estimada de inicio" type="date" ></label><label class="fld"><span>Requisitos de prueba u observaciones</span><textarea name="Requisitos u observaciones" rows="3"></textarea></label></section>
+<button type="submit" id="send">Enviar información</button>
+<p id="status" role="alert" hidden></p>
+<p class="note">La información proporcionada se utilizará para evaluar su requerimiento y contactarle.</p>
+</form>
+<div class="card" id="done" role="status" tabindex="-1" hidden>
+<h1>Información recibida</h1>
+<p class="intro">Gracias. Revisaremos su requerimiento y nos pondremos en contacto con usted. Si desea compartir fotografías de la carga o de la tarima actual, puede enviarlas a <a href="mailto:info@onepack.com.sv">info@onepack.com.sv</a>.</p>
+</div>
+</main>
+<script>
+(function(){
+const f=document.getElementById('form'),send=document.getElementById('send'),st=document.getElementById('status');
+const q=s=>f.querySelector(s), vals=n=>[...f.querySelectorAll('[name="'+n+'"]:checked')].map(i=>i.value);
+function sync(){
+  const fit=vals('Compatibilidad con 48 x 40')[0];
+  document.getElementById('dimBox').hidden=!(fit==='No'||fit==='Requiere validación');
+  document.getElementById('rackBox').hidden=!vals('Uso con carga').includes('Almacenamiento en rack');
+}
+f.addEventListener('change',sync); sync();
+f.addEventListener('input',e=>{const w=e.target.closest('.fld');if(w)w.classList.remove('invalid');st.hidden=true;});
+const visible=el=>!el.closest('[hidden]');
+function validate(){
+  const bad=[];
+  f.querySelectorAll('.fld').forEach(w=>w.classList.remove('invalid'));
+  f.querySelectorAll('input[required],select[required]').forEach(el=>{if(visible(el)&&(!el.value.trim()||!el.checkValidity()))bad.push(el);});
+  f.querySelectorAll('fieldset[data-req]').forEach(s=>{if(!s.querySelector(':checked'))bad.push(s.querySelector('input'));});
+  bad.forEach(el=>el.closest('.fld').classList.add('invalid'));
+  bad.sort((a,b)=>a.compareDocumentPosition(b)&4?-1:1);
+  return bad;
+}
+function collect(){
+  const out={};
+  f.querySelectorAll('input,select,textarea').forEach(el=>{
+    if(el.name==='botcheck'||!visible(el)||el.name in out)return;
+    const v=(el.type==='checkbox'||el.type==='radio')?vals(el.name).join(', '):el.value.trim();
+    if(v)out[el.name]=v;
+  });
+  return out;
+}
+function toZoho(d){
+  const name=d['Nombre completo'],i=name.indexOf(' '),z=new FormData();
+  z.append('xnQsjsdp','7a61b17c18ae0aa6dcecec8a409788a340be7450d68082251863caa310f05499');z.append('zc_gad','');
+  z.append('xmIwtLD','d1b9a7d34e39df46c59ea4484c5eb03cd26f9a59efc23c03a2a0979c580895e1c88c27be7e529119d8d6099b9ed3692e');
+  z.append('actionType','TGVhZHM=');z.append('returnURL','null');z.append('aG9uZXlwb3Q','');
+  z.append('Company',d['Empresa']);z.append('First Name',i>-1?name.slice(0,i):'');z.append('Last Name',i>-1?name.slice(i+1):name);
+  z.append('Email',d.email);z.append('Phone',d['Teléfono o WhatsApp']);z.append('Lead Source','Manual');
+  z.append('Description','Valoración de proyecto (tarima plástica 48 x 40)\n\n'+Object.entries(d).map(([k,v])=>k+': '+v).join('\n'));
+  fetch('https://crm.zoho.com/crm/WebToLeadForm',{method:'POST',body:z,mode:'no-cors',keepalive:true}).catch(()=>{});
+}
+function fail(t){st.textContent=t;st.hidden=false;}
+f.addEventListener('submit',async e=>{
+  e.preventDefault(); st.hidden=true;
+  if(q('[name="botcheck"]').checked)return;
+  const bad=validate();
+  if(bad.length){fail('Revise los campos marcados. Pendientes: '+bad.length+'.');bad[0].focus();return;}
+  const d=collect();
+  send.disabled=true;send.textContent='Enviando...';
+  try{
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify(Object.assign({access_key:'d542179f-c955-44ca-97e3-5d65ca54f1a0',subject:'Valoración de proyecto: '+d['Empresa'],from_name:'Formulario de valoración | onepack.com.sv'},d))});
+    const j=await res.json(); if(!j.success)throw new Error(j.message);
+    toZoho(d);
+    f.hidden=true;const done=document.getElementById('done');done.hidden=false;done.focus();window.scrollTo(0,0);
+  }catch(err){fail('No fue posible enviar la información. Intente nuevamente o escríbanos a info@onepack.com.sv.');}
+  finally{send.disabled=false;send.textContent='Enviar información';}
+});
+})();
+</script>
+</body>
+</html>

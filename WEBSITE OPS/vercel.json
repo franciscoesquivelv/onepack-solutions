@@ -81,6 +81,12 @@
   ],
   "headers": [
     {
+      "source": "/valoracion-de-proyecto",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    },
+    {
       "source": "/assets/imgs/(.*)",
       "headers": [
         {
